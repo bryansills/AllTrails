@@ -9,7 +9,7 @@ espressoCore = "3.7.0"
 junit = "4.13.2"
 kotlin = "2.4.21"
 lifecycle = "2.11.1"
-metro = "1.6.0"
+metro = "1.6.1"
 nav3 = "1.2.2"
 retrofit = "3.0.0"
 
